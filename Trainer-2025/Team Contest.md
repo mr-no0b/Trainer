@@ -1,0 +1,9 @@
+https://vjudge.net/contest/740282
+https://vjudge.net/contest/742327
+https://vjudge.net/contest/742482
+https://vjudge.net/contest/743960
+https://vjudge.net/contest/744227
+https://vjudge.net/contest/745502
+https://vjudge.net/contest/745786
+https://vjudge.net/contest/747480
+https://vjudge.net/contest/747695
